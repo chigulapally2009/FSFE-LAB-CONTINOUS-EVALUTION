@@ -1,0 +1,14 @@
+<html>
+    <body>
+        <script>
+            let numbers = [1,2,3,4,5];
+            document.write("Original vlaues are " + numbers + "<br><br>");
+            let n1=numbers.map(a=>a+5); //it changes all the values in the array
+            document.write("Map values are " + n1+ "<br><br>");
+            let n2= numbers.filter(a=>a>2); //it reduces the size of array based on condition
+            docuemnt.write("Filter values are " +n2+ "<br><br>");
+            let n3= number.reduces((acc,a)=>acc*a,1) //it is used to sum up or for the product purpose
+            document.write("Value is "+n3+"<br><br>");
+        </script>
+    </body>
+</html>
